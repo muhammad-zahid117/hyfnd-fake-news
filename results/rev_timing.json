@@ -1,0 +1,75 @@
+{
+ "LR + TF-IDF": {
+  "runs_s": [
+   0.093,
+   0.104,
+   0.105
+  ],
+  "median_s": 0.10432936399956816,
+  "routed": null
+ },
+ "Stage 1 (L + S, linear)": {
+  "runs_s": [
+   0.139,
+   0.15,
+   0.141
+  ],
+  "median_s": 0.141036424000049,
+  "routed": null
+ },
+ "RoBERTa mean + LR": {
+  "runs_s": [
+   110.514,
+   113.833,
+   113.498
+  ],
+  "median_s": 113.49791425500007,
+  "routed": null
+ },
+ "Early fusion (mean) + LR": {
+  "runs_s": [
+   114.784,
+   119.375,
+   123.628
+  ],
+  "median_s": 119.37495180100086,
+  "routed": null
+ },
+ "Gated fusion network (SVD-300)": {
+  "runs_s": [
+   115.186,
+   111.798,
+   111.975
+  ],
+  "median_s": 111.97532623600091,
+  "routed": null
+ },
+ "Cascade A: original (gated net, val-accuracy rule)": {
+  "runs_s": [
+   0.185,
+   0.201,
+   0.197
+  ],
+  "median_s": 0.1974044969992974,
+  "routed": 0.0
+ },
+ "HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule": {
+  "runs_s": [
+   5.348,
+   5.226,
+   5.307
+  ],
+  "median_s": 5.307153992998792,
+  "routed": 0.027
+ },
+ "_env": {
+  "cpu": "x86_64",
+  "cores": 2,
+  "threads": "2",
+  "n_headlines": 1000,
+  "batch_size": 64,
+  "runs": 3,
+  "tau_v2": 0.52,
+  "tau_a": 0.5
+ }
+}

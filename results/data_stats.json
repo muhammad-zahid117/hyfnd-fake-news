@@ -1,0 +1,24 @@
+{
+  "politifact": {
+    "raw_total": 1056,
+    "raw_fake": 432,
+    "raw_real": 624,
+    "after_short_removed": 1010,
+    "conflicting_label_keys": 2,
+    "final_total": 949,
+    "final_fake": 415,
+    "final_real": 534,
+    "roberta_seconds": 130.2
+  },
+  "gossipcop": {
+    "raw_total": 22140,
+    "raw_fake": 5323,
+    "raw_real": 16817,
+    "after_short_removed": 21632,
+    "conflicting_label_keys": 106,
+    "final_total": 20274,
+    "final_fake": 4701,
+    "final_real": 15573,
+    "roberta_seconds": 2874.1
+  }
+}

@@ -1,0 +1,12 @@
+# FakeNewsNet CSVs: download them yourself (see data/README.md)
+data/*_fake.csv
+data/*_real.csv
+# model weights and generated outputs
+weights/*
+!weights/.gitkeep
+out/*
+!out/.gitkeep
+ext/*
+!ext/.gitkeep
+__pycache__/
+*.log

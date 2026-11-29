@@ -1,0 +1,9 @@
+# Versions used for the reported runs (Python 3.13). Newer versions should work.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+matplotlib==3.11.2
+msgpack>=1.0
+vaderSentiment>=3.3.2
+autograd>=1.7

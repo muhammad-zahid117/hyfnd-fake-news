@@ -50,5 +50,8 @@ for ds in politifact gossipcop; do python analysis.py $ds overlap entity errors 
 # 10. Timing under equal conditions (TABLE 9, FIGURE 11)
 python timing.py
 
-# 11. Figures of the revised paper and the graphical abstract -> out/figures_rev/
+# 11. Reviewer round-2 checks: SVM AUC, corrected resampled t-test, overlap threshold sensitivity
+python round2.py
+
+# 12. Figures of the revised paper and the graphical abstract -> out/figures_rev/
 python rev_figures.py

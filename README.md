@@ -95,6 +95,7 @@ exactly.
 | TABLE 10; FIGURE 12 (cross-dataset) | `rev_experiments.py` (seeds 0–4) | `cross` in `out/rev_summary_<dataset>_random.json` |
 | TABLE 11 (chronological) | `chrono.py` | `out/rev_summary_<dataset>_chrono.json`, `..._datedrandom.json` |
 | TABLE 12; Sections 5.9, 5.10 | `analysis.py` | `out/overlap_<dataset>.json`, `out/entity_<dataset>.json`, `out/errors_<dataset>.json` |
+| SVM AUC (TABLES 3, 4); corrected resampled t-test (Section 5.1); near-duplicate threshold sensitivity (Section 5.9) | `round2.py` | `out/round2.json` |
 | Calibration (Section 5.5) | `rev_experiments.py` | `calibration` in `out/rev_summary_<dataset>_random.json` |
 | FIGURES 1, 2, 5, 7, 8, 10–12; graphical abstract | `rev_figures.py` | `out/figures_rev/` |
 

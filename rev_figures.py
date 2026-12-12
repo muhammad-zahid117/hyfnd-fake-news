@@ -24,7 +24,7 @@ LAB = {"LR + TF-IDF": "LR + TF-IDF", "Linear SVM + TF-IDF": "Linear SVM + TF-IDF
        "RoBERTa CLS + LR": "RoBERTa ([CLS]) + LR", "Early fusion (mean) + LR": "Early fusion + LR",
        "Stacking without gate + LR": "Stacking (no gate)", "Stage 1 (L + S, linear)": "Stage 1 alone",
        "Gated fusion network (SVD-300)": "Gated fusion network", "HyFND-LGF (late gated fusion)": "HyFND-LGF (late gate)",
-       "Cascade A: original (gated net, val-accuracy rule)": "Original cascade", V2: "HyFND-v2 cascade"}
+       "Cascade A: original (gated net, val-accuracy rule)": "Gated-network cascade", V2: "HyFND cascade"}
 
 
 def save(fig, name):
@@ -203,8 +203,8 @@ def fig10():
 
 
 TIMING = [("LR + TF-IDF", "TF-IDF + LR", MUTED), ("Stage 1 (L + S, linear)", "Stage 1 alone", MUTED),
-          ("Cascade A: original (gated net, val-accuracy rule)", "Original cascade (0% routed)", MUTED),
-          (V2, "HyFND-v2 cascade (2.7% routed)", BLUE),
+          ("Cascade A: original (gated net, val-accuracy rule)", "Gated-network cascade (0% routed)", MUTED),
+          (V2, "HyFND cascade (2.7% routed)", BLUE),
           ("Gated fusion network (SVD-300)", "Gated fusion network", VIOLET),
           ("RoBERTa mean + LR", "RoBERTa (mean) + LR", AQUA), ("Early fusion (mean) + LR", "Early fusion + LR", ORANGE)]
 
@@ -303,9 +303,9 @@ def graphical_abstract():
     rp, rg = (100 * np.mean([c["C"]["routed"] for c in ISO[n]]) for n in NAMES)
     ax.text(17.15, 7.75, f"Transformer on {rg:.0f}–{rp:.0f}% of headlines", fontsize=15.5, fontweight="bold", color=BLUE, va="center")
     ax.text(17.15, 6.85, "same F1 as early fusion, which runs it on every headline;\n"
-            "better than Stage 1 alone on both datasets (Wilcoxon p ≤ 0.01)", fontsize=9.5, color=INK2, va="center", linespacing=1.35)
+            "ahead of Stage 1 alone on 9 of 10 splits on both datasets", fontsize=9.5, color=INK2, va="center", linespacing=1.35)
     rows = [("TF-IDF + LR", "LR + TF-IDF", REF), ("Stage 1", "Stage 1 (L + S, linear)", MUTED),
-            ("Early fusion", "Early fusion (mean) + LR", ORANGE), ("HyFND-v2", V2, BLUE)]
+            ("Early fusion", "Early fusion (mean) + LR", ORANGE), ("HyFND", V2, BLUE)]
     for k, (n, lab, x0) in enumerate([("politifact", "PolitiFact", 0.668), ("gossipcop", "GossipCop", 0.838)]):
         a = fig.add_axes([x0, 0.12, 0.135, 0.42]); M = SUM[n]["metrics"]
         vals = [M[m]["f1"][0] for _, m, _ in rows]; sds = [M[m]["f1"][1] for _, m, _ in rows]
@@ -323,7 +323,7 @@ def graphical_abstract():
         for s in ("left", "bottom"):
             a.spines[s].set_color(AXIS)
         a.grid(axis="x", color=GRID, lw=0.6); a.set_axisbelow(True)
-    ax.text(17.15, 0.62, "Mean ± sd over 10 splits; 22.5× faster than early fusion on CPU.",
+    ax.text(17.15, 0.62, "Mean ± sd over 10 splits. Speed-ups depend on hardware and routing share.",
             fontsize=8.6, color=INK2, va="center")
     fig.savefig(os.path.join(FIG, "graphical_abstract.png"), dpi=300, facecolor="white")
     plt.close(fig)

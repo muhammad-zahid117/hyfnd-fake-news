@@ -1,0 +1,342 @@
+{
+ "svm_auc_politifact": [
+  92.08985474608716,
+  2.7114186867974577
+ ],
+ "svm_auc_politifact_per_split": [
+  91.13838531696881,
+  94.70780317531809,
+  88.80756671545997,
+  92.47832451300528,
+  91.84776489134107,
+  94.76410314153811,
+  93.68314379011373,
+  93.49172390496565,
+  86.31910820853508,
+  93.66062380362571
+ ],
+ "svm_auc_gossipcop": [
+  87.86618967931425,
+  0.49886202291472587
+ ],
+ "svm_auc_gossipcop_per_split": [
+  88.0643079129811,
+  88.43202076431817,
+  87.35101260202863,
+  87.59997950889657,
+  88.35101260202862,
+  87.0737679724053,
+  88.16047949182064,
+  88.10832963355078,
+  87.25378231617772,
+  88.26720398893482
+ ],
+ "corrected_t": {
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Stage 1 (L + S, linear)": {
+   "diff": 1.6642893351000694,
+   "t": 1.8066664992084953,
+   "p_corrected": 0.10428410959075857,
+   "p_wilcoxon": 0.009765625
+  },
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Early fusion (mean) + LR": {
+   "diff": 0.4536666316509354,
+   "t": 0.8281104737714199,
+   "p_corrected": 0.42902010834005466,
+   "p_wilcoxon": 0.1484375
+  },
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Stacking without gate + LR": {
+   "diff": -1.2244632327538312,
+   "t": -0.7476403683020304,
+   "p_corrected": 0.473758078417955,
+   "p_wilcoxon": 0.16015625
+  },
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|LR + TF-IDF": {
+   "diff": 1.2207685798379102,
+   "t": 0.7132584950201392,
+   "p_corrected": 0.4937641036590966,
+   "p_wilcoxon": 0.275390625
+  },
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Gated fusion network (SVD-300)": {
+   "diff": 5.088896728434699,
+   "t": 2.678913471309392,
+   "p_corrected": 0.025250975942145364,
+   "p_wilcoxon": 0.00390625
+  },
+  "politifact|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Cascade A: original (gated net, val-accuracy rule)": {
+   "diff": 1.7811081665602984,
+   "t": 1.257493174128872,
+   "p_corrected": 0.2402240030714783,
+   "p_wilcoxon": 0.02734375
+  },
+  "politifact|HyFND-LGF (late gated fusion)|Gated fusion network (SVD-300)": {
+   "diff": 4.233184684391054,
+   "t": 2.3845870468666415,
+   "p_corrected": 0.040918869088808034,
+   "p_wilcoxon": 0.00390625
+  },
+  "politifact|HyFND-LGF (late gated fusion)|Stacking without gate + LR": {
+   "diff": -2.080175276797476,
+   "t": -1.3417664140604852,
+   "p_corrected": 0.21254071402146893,
+   "p_wilcoxon": 0.01953125
+  },
+  "politifact|Early fusion (mean) + LR|HyFND-LGF (late gated fusion)": {
+   "diff": 0.4020454123927095,
+   "t": 0.20995101881373093,
+   "p_corrected": 0.8383817493424213,
+   "p_wilcoxon": 0.6953125
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Stage 1 (L + S, linear)": {
+   "diff": 0.9672118301435816,
+   "t": 1.970201304412001,
+   "p_corrected": 0.08031611090684176,
+   "p_wilcoxon": 0.00390625
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Early fusion (mean) + LR": {
+   "diff": 0.2581209360160514,
+   "t": 0.6947787230899812,
+   "p_corrected": 0.5047335777439097,
+   "p_wilcoxon": 0.232421875
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Stacking without gate + LR": {
+   "diff": 2.1495495141310172,
+   "t": 3.2839687946677327,
+   "p_corrected": 0.00946907183020536,
+   "p_wilcoxon": 0.00390625
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|LR + TF-IDF": {
+   "diff": 1.3308913421686897,
+   "t": 1.8798556101339248,
+   "p_corrected": 0.09282769777159222,
+   "p_wilcoxon": 0.005859375
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Gated fusion network (SVD-300)": {
+   "diff": 3.97832342859592,
+   "t": 4.731658224006283,
+   "p_corrected": 0.0010714002005588255,
+   "p_wilcoxon": 0.001953125
+  },
+  "gossipcop|HyFND-v2: Stage 2 = early fusion, OOF cost-aware rule|Cascade A: original (gated net, val-accuracy rule)": {
+   "diff": 0.9672118301435816,
+   "t": 1.970201304412001,
+   "p_corrected": 0.08031611090684176,
+   "p_wilcoxon": 0.00390625
+  },
+  "gossipcop|HyFND-LGF (late gated fusion)|Gated fusion network (SVD-300)": {
+   "diff": 2.6986352027768596,
+   "t": 3.46563350560274,
+   "p_corrected": 0.00709746216718916,
+   "p_wilcoxon": 0.001953125
+  },
+  "gossipcop|HyFND-LGF (late gated fusion)|Stacking without gate + LR": {
+   "diff": 0.8698612883119565,
+   "t": 1.577221705204327,
+   "p_corrected": 0.14919957956736335,
+   "p_wilcoxon": 0.00390625
+  },
+  "gossipcop|Early fusion (mean) + LR|HyFND-LGF (late gated fusion)": {
+   "diff": 1.0215672898030093,
+   "t": 1.5237492606893501,
+   "p_corrected": 0.16190607331296153,
+   "p_wilcoxon": 0.02734375
+  }
+ },
+ "overlap_sensitivity": {
+  "politifact": {
+   "0.4|0.85": {
+    "kept": 80.10526315789473,
+    "TF-IDF + LR": 82.76846559664426,
+    "Stage 1": 82.19271755665424,
+    "RoBERTa + LR": 81.76746379411478,
+    "Early fusion": 83.33995515325115,
+    "HyFND": 83.81966933562943
+   },
+   "0.4|0.9": {
+    "kept": 81.05263157894737,
+    "TF-IDF + LR": 82.71007752449329,
+    "Stage 1": 82.13141753352217,
+    "RoBERTa + LR": 81.71448366166445,
+    "Early fusion": 83.28220439337272,
+    "HyFND": 83.76108762956571
+   },
+   "0.4|0.95": {
+    "kept": 81.6842105263158,
+    "TF-IDF + LR": 82.61814099561994,
+    "Stage 1": 82.10026205862802,
+    "RoBERTa + LR": 81.6845743851284,
+    "Early fusion": 83.2462980036555,
+    "HyFND": 83.72468172198435
+   },
+   "0.5|0.85": {
+    "kept": 89.8421052631579,
+    "TF-IDF + LR": 82.87324734079672,
+    "Stage 1": 82.21663472387765,
+    "RoBERTa + LR": 81.90724275568002,
+    "Early fusion": 83.57344810798895,
+    "HyFND": 84.05043226892326
+   },
+   "0.5|0.9": {
+    "kept": 91.0,
+    "TF-IDF + LR": 82.82229598342073,
+    "Stage 1": 82.16277158921979,
+    "RoBERTa + LR": 81.85934193854843,
+    "Early fusion": 83.52200273807225,
+    "HyFND": 83.99832308778183
+   },
+   "0.5|0.95": {
+    "kept": 92.36842105263159,
+    "TF-IDF + LR": 82.76700315435043,
+    "Stage 1": 82.1549540343054,
+    "RoBERTa + LR": 81.85526951851247,
+    "Early fusion": 83.50996502816557,
+    "HyFND": 83.98433118464905
+   },
+   "0.6|0.85": {
+    "kept": 93.36842105263158,
+    "TF-IDF + LR": 83.02128935879004,
+    "Stage 1": 82.59784321194766,
+    "RoBERTa + LR": 82.34541779261814,
+    "Early fusion": 83.80454246527901,
+    "HyFND": 84.26445628030966
+   },
+   "0.6|0.9": {
+    "kept": 94.78947368421052,
+    "TF-IDF + LR": 82.97130071984434,
+    "Stage 1": 82.54505728819399,
+    "RoBERTa + LR": 82.29890925497945,
+    "Early fusion": 83.75469966181302,
+    "HyFND": 84.21399044180035
+   },
+   "0.6|0.95": {
+    "kept": 96.26315789473684,
+    "TF-IDF + LR": 82.91666140043385,
+    "Stage 1": 82.5365534058488,
+    "RoBERTa + LR": 82.292648744339,
+    "Early fusion": 83.74269537719316,
+    "HyFND": 84.20002912701587
+   },
+   "0.7|0.85": {
+    "kept": 94.84210526315789,
+    "TF-IDF + LR": 83.01886243342967,
+    "Stage 1": 82.53194221146802,
+    "RoBERTa + LR": 82.20033738295977,
+    "Early fusion": 83.69394616392697,
+    "HyFND": 84.150151856094
+   },
+   "0.7|0.9": {
+    "kept": 96.31578947368419,
+    "TF-IDF + LR": 82.96887379448397,
+    "Stage 1": 82.47915628771436,
+    "RoBERTa + LR": 82.15382884532109,
+    "Early fusion": 83.64410336046099,
+    "HyFND": 84.09968601758467
+   },
+   "0.7|0.95": {
+    "kept": 97.84210526315789,
+    "TF-IDF + LR": 82.91397094819054,
+    "Stage 1": 82.47057902304785,
+    "RoBERTa + LR": 82.14800410963836,
+    "Early fusion": 83.63201438689046,
+    "HyFND": 84.08568101854141
+   }
+  },
+  "gossipcop": {
+   "0.4|0.85": {
+    "kept": 55.17632552404439,
+    "TF-IDF + LR": 62.16911322755391,
+    "Stage 1": 63.28957998230369,
+    "RoBERTa + LR": 55.136819857227124,
+    "Early fusion": 64.53906114830451,
+    "HyFND": 64.78955532241294
+   },
+   "0.4|0.9": {
+    "kept": 55.64241676942046,
+    "TF-IDF + LR": 62.13066536205508,
+    "Stage 1": 63.24201800141846,
+    "RoBERTa + LR": 55.10813513438586,
+    "Early fusion": 64.50674201754383,
+    "HyFND": 64.72656136470616
+   },
+   "0.4|0.95": {
+    "kept": 55.85943279901356,
+    "TF-IDF + LR": 62.08672521094214,
+    "Stage 1": 63.17753517496577,
+    "RoBERTa + LR": 55.10895263515499,
+    "Early fusion": 64.44264307983507,
+    "HyFND": 64.65858760238868
+   },
+   "0.5|0.85": {
+    "kept": 76.9691738594328,
+    "TF-IDF + LR": 65.08437796893786,
+    "Stage 1": 65.84458768867346,
+    "RoBERTa + LR": 57.52439997212463,
+    "Early fusion": 66.9339268652727,
+    "HyFND": 67.1692535558539
+   },
+   "0.5|0.9": {
+    "kept": 77.77558569667077,
+    "TF-IDF + LR": 65.07115820563675,
+    "Stage 1": 65.83265935483686,
+    "RoBERTa + LR": 57.49929331861382,
+    "Early fusion": 66.9261466502683,
+    "HyFND": 67.15055375114359
+   },
+   "0.5|0.95": {
+    "kept": 78.20468557336622,
+    "TF-IDF + LR": 65.01347053908694,
+    "Stage 1": 65.7572606922374,
+    "RoBERTa + LR": 57.459444715072266,
+    "Early fusion": 66.82147531116973,
+    "HyFND": 67.05190847300473
+   },
+   "0.6|0.85": {
+    "kept": 88.7225647348952,
+    "TF-IDF + LR": 66.64247115317967,
+    "Stage 1": 67.11286060371943,
+    "RoBERTa + LR": 58.65112862427994,
+    "Early fusion": 68.09510455971149,
+    "HyFND": 68.27595553338429
+   },
+   "0.6|0.9": {
+    "kept": 89.87669543773119,
+    "TF-IDF + LR": 66.60909765651459,
+    "Stage 1": 67.08301012573469,
+    "RoBERTa + LR": 58.59504798847853,
+    "Early fusion": 68.04810747067066,
+    "HyFND": 68.23563479775376
+   },
+   "0.6|0.95": {
+    "kept": 90.4833538840937,
+    "TF-IDF + LR": 66.53619510933822,
+    "Stage 1": 66.9883352817051,
+    "RoBERTa + LR": 58.49880485419014,
+    "Early fusion": 67.91915614239994,
+    "HyFND": 68.11583155763851
+   },
+   "0.7|0.85": {
+    "kept": 94.17262638717632,
+    "TF-IDF + LR": 66.96792689685898,
+    "Stage 1": 67.3871223509046,
+    "RoBERTa + LR": 58.789224375703725,
+    "Early fusion": 68.23383586883963,
+    "HyFND": 68.476510438199
+   },
+   "0.7|0.9": {
+    "kept": 95.63008631319357,
+    "TF-IDF + LR": 66.94950786095167,
+    "Stage 1": 67.35637118608437,
+    "RoBERTa + LR": 58.763044227032104,
+    "Early fusion": 68.2094039896665,
+    "HyFND": 68.44221500450007
+   },
+   "0.7|0.95": {
+    "kept": 96.4118372379778,
+    "TF-IDF + LR": 66.86239505486456,
+    "Stage 1": 67.24222740061964,
+    "RoBERTa + LR": 58.68178877737677,
+    "Early fusion": 68.06252704668569,
+    "HyFND": 68.29984481490388
+   }
+  }
+ }
+}
